@@ -1,5 +1,5 @@
-# syntax=docker/dockerfile:1.28.0@sha256:bb22d9815c728170f72750f4e5b0d672e06176142e1d602c7e66c050100b7e5b
-FROM registry.suse.com/bci/golang:1.27@sha256:634cd6f1e373bcde01a1f8df6d1c3a9784142353a0842b5371d6385b4e9d2abb AS base
+# syntax=docker/dockerfile:1.29.0@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+FROM registry.suse.com/bci/golang:1.27@sha256:20025c10e423bc9ac419ea218073d3de1a06f2f38e3b74e11e6cea1471ac9a01 AS base
 
 ARG TARGETARCH
 ARG http_proxy
